@@ -1,0 +1,17 @@
+Initializing n8n process
+n8n ready on ::, port 5678
+
+There is a deprecation related to your environment variables. Please take the recommended actions to update your configuration:
+ - N8N_BLOCK_ENV_ACCESS_IN_NODE -> The default value of N8N_BLOCK_ENV_ACCESS_IN_NODE will be changed from false to true in a future version. If you need to access environment variables from the Code Node or from expressions, please set N8N_BLOCK_ENV_ACCESS_IN_NODE=false. Learn more: https://docs.n8n.io/hosting/configuration/environment-variables/security/
+
+n8n Task Broker ready on 127.0.0.1, port 5679
+Initializing AuthRolesService...
+AuthRolesService initialized successfully.
+[license SDK] Skipping renewal on init: license cert is not initialized
+Registered runner "JS Task Runner" (Vc3zaxWxL5508tMU51GXd) 
+Version: 1.109.2
+
+Editor is now accessible via:
+http://localhost:5678
+(node:8761) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
